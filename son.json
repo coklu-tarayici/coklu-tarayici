@@ -1,4 +1,4 @@
 {
- "veri": "{\"program\":\"coklu-tarayici\",\"surum\":\"3.0\",\"notlar\":\"Thunderbird’e gelen doğrulama kodları panelde görünebiliyor. Ayarlar içinden açılır.\",\"dosyalar\":{\"main.js\":\"1a9000e9277e41c113e2240ba00a429d299c2e7626543180ce2c85087ad57cff\",\"preload.js\":\"78762f57c50f8e500c94abbe1c51b5d87a71fac7f93c72a6152f30361e2506cf\",\"app.html\":\"a14b70f9b18c769589d0bb29ee1e577a5bb2e0c8ec4723fa6b6fccedad4a98c5\"}}",
- "imza": "sO2cgxQQ8Yoa5+aYNt4Vb9xOXenpiG9/NyOPJXOhMhy44ECoJ6W8bZYtgLuHan2GWe2O/i4JnpEJx3mXTHrWCA=="
+ "veri": "{\"program\":\"coklu-tarayici\",\"surum\":\"3.2\",\"notlar\":\"Yeni hesaplar 1’den değil, kaldığı numaradan devam ediyor. Site başlığındaki ⋯ düğmesinden bütün hesapların açılış adresi tek seferde değişiyor.\",\"dosyalar\":{\"main.js\":\"f2ac25568e66766a327d3694b5df0ea368a586370d18f4c6b16ea4f8fb14b48e\",\"preload.js\":\"78762f57c50f8e500c94abbe1c51b5d87a71fac7f93c72a6152f30361e2506cf\",\"app.html\":\"65d4612bce62398962f447507f1e4f4b101419a0a9c90cb32cb8e06c6cbff047\"}}",
+ "imza": "5brTzvzD6QWzVEn7YiZAntvDiwnyK12ZVQ0cXzDXEjbh2HsimPCMwWbwU1v14RZgzBVMEeveUTD4tkHrhbQIBQ=="
 }
