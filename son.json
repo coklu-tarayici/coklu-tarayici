@@ -1,4 +1,4 @@
 {
- "veri": "{\"program\":\"coklu-tarayici\",\"surum\":\"2.9\",\"notlar\":\"Güncellemeler yeni adresten geliyor. Hesaplar ve girişler aynı.\",\"dosyalar\":{\"main.js\":\"ee2d110d749700bb65d23b598f57d76fceb49badd17540e7711f3dd62ea81702\",\"preload.js\":\"78762f57c50f8e500c94abbe1c51b5d87a71fac7f93c72a6152f30361e2506cf\",\"app.html\":\"0e9c04925b84e466952defdff3c10a1e8651eac10c995527c308fc88b976913d\"}}",
- "imza": "DxnikOpZPsN0e+XacWYR/cFYfLp5yBzWMMqBqpjT7nezk+9Pvv/1iianVBPwYnR0eg846v3ATJnheERemjRyAA=="
+ "veri": "{\"program\":\"coklu-tarayici\",\"surum\":\"3.0\",\"notlar\":\"Thunderbird’e gelen doğrulama kodları panelde görünebiliyor. Ayarlar içinden açılır.\",\"dosyalar\":{\"main.js\":\"1a9000e9277e41c113e2240ba00a429d299c2e7626543180ce2c85087ad57cff\",\"preload.js\":\"78762f57c50f8e500c94abbe1c51b5d87a71fac7f93c72a6152f30361e2506cf\",\"app.html\":\"a14b70f9b18c769589d0bb29ee1e577a5bb2e0c8ec4723fa6b6fccedad4a98c5\"}}",
+ "imza": "sO2cgxQQ8Yoa5+aYNt4Vb9xOXenpiG9/NyOPJXOhMhy44ECoJ6W8bZYtgLuHan2GWe2O/i4JnpEJx3mXTHrWCA=="
 }
